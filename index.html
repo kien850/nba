@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>NBA Basketball Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #ffffff;
+      color: #111111;
+      line-height: 1.5;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* HEADER */
+    header {
+      padding: 16px 24px;
+      border-bottom: 1px solid #e5e5e5;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      background: #ffffff;
+      z-index: 10;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 1px;
+    }
+
+    .top-nav {
+      display: flex;
+      gap: 12px;
+      font-size: 14px;
+    }
+
+    .nav-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid #ddd;
+      background: #fff;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+      font-size: 14px;
+    }
+
+    .nav-btn:hover {
+      background: #f5f5f5;
+      border-color: #111;
+    }
+
+    main {
+      padding: 24px 16px 40px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .page-badge {
+      font-size: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid #ddd;
+      margin-bottom: 10px;
+      color: #555;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin: 30px 0 10px;
+    }
+
+    h3 {
+      font-size: 18px;
+      margin: 16px 0 6px;
+    }
+
+    p {
+      margin-bottom: 8px;
+      font-size: 14px;
+      color: #444;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0 14px;
+    }
+
+    .chip {
+      font-size: 11px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #ddd;
+      color: #555;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 6px;
+      margin-bottom: 10px;
+    }
+
+    .news-card {
+      border: 1px solid #eeeeee;
+      border-radius: 12px;
+      padding: 10px 12px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      background: #fff;
+    }
+
+    .news-tag {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #999;
+    }
+
+    .news-title {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .news-meta {
+      font-size: 11px;
+      color: #777;
+    }
+
+    .news-body {
+      font-size: 12px;
+      color: #555;
+    }
+
+    .fake-img {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid #eee;
+      height: 110px;
+display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      color: #999;
+      margin-bottom: 6px;
+      text-align: center;
+      padding: 4px;
+    }
+
+    .section-note {
+      font-size: 12px;
+      color: #777;
+      margin-bottom: 4px;
+    }
+
+    ul {
+      margin-left: 18px;
+      font-size: 14px;
+      color: #444;
+    }
+
+    ul li {
+      margin-bottom: 4px;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #eee;
+      margin: 24px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">NBA HUB</div>
+    <nav class="top-nav">
+      <a class="nav-btn" href="#home">Trang chủ</a>
+      <a class="nav-btn" href="#trade">Trade Tracker</a>
+      <a class="nav-btn" href="#freeagency">Free Agency</a>
+      <a class="nav-btn" href="#teammoves">Team Moves</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- TRANG CHỦ -->
+    <section id="home">
+      <div class="page-badge">Trang chủ</div>
+      <h1>Chào mừng đến với NBA Hub</h1>
+      <p>
+        Đây là website nhỏ về bóng rổ NBA gồm 1 trang chủ, 3 trang con và mỗi trang con có 3 mục nhỏ (trang cháu).
+        Các nội dung xoay quanh chuyển nhượng, free agency và các động thái xây dựng đội bóng.
+      </p>
+      <p>
+      </p>
+      <ul>
+        <li><strong>Trade Tracker:</strong> Tổng hợp các thương vụ trao đổi giữa các đội NBA.</li>
+        <li><strong>Free Agency:</strong> Cập nhật tin cầu thủ hết hạn hợp đồng, ký mới, gia hạn.</li>
+        <li><strong>Team Moves:</strong> Theo dõi cách các đội xây dựng đội hình: tranh cúp hay tái thiết lâu dài.</li>
+      </ul>
+    </section>
+
+    <hr />
+
+    <!-- TRANG CON 1: TRADE TRACKER -->
+    <section id="trade">
+      <div class="page-badge">Trang con 1</div>
+      <h2>Trade Tracker</h2>
+      <p class="section-note">Trang con gồm 3 mục nhỏ (trang cháu): Blockbuster Trades, Role Player Deals, Draft Day Trades.</p>
+
+      <!-- cháu 1 -->
+      <h3>1. Blockbuster Trades</h3>
+      <p>
+        Các thương vụ bom tấn liên quan tới siêu sao, thường đổi lại là nhiều lượt chọn vòng 1 hoặc gói cầu thủ rất lớn.
+      </p>
+      <div class="chips">
+        <span class="chip">Superstar</span>
+        <span class="chip">Future picks</span>
+        <span class="chip">Mega deal</span>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="fake-img">Damian Lillard trong màu áo Milwaukee Bucks</div>
+          <div class="news-tag">Blockbuster</div>
+          <div class="news-title">Portland Trail Blazers trade Damian Lillard sang Milwaukee Bucks</div>
+<div class="news-meta">Thương vụ nhiều đội · Gói pick vòng 1 cực lớn</div>
+          <div class="news-body">
+            Bucks ghép Lillard với Giannis Antetokounmpo để tạo nên bộ đôi tấn công cực mạnh,
+            trong khi Blazers thu về nhiều lượt chọn vòng 1 và cầu thủ trẻ để tái thiết lâu dài.
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="fake-img">Kevin Durant bắt tay Devin Booker tại Phoenix Suns</div>
+          <div class="news-tag">Superstar core</div>
+          <div class="news-title">Brooklyn Nets chuyển Kevin Durant tới Phoenix Suns</div>
+          <div class="news-meta">Nets tái thiết · Suns all-in cho chức vô địch</div>
+          <div class="news-body">
+            Suns đánh đổi dàn cầu thủ trẻ để lập bộ ba tấn công Booker – Durant – Beal, còn Nets nhận lại
+            nhiều pick và pick swap để xây dựng thế hệ mới.
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="fake-img">James Harden trong màu áo Los Angeles Clippers</div>
+          <div class="news-tag">Star guard</div>
+          <div class="news-title">James Harden rời Philadelphia 76ers để đến Los Angeles Clippers</div>
+          <div class="news-meta">Thêm playmaker · Cân bằng đội hình</div>
+          <div class="news-body">
+            Clippers tăng khả năng cầm bóng và kiến tạo bên cạnh Kawhi Leonard và Paul George;
+            76ers nhận về gói cầu thủ xoay vòng và một số lượt pick tương lai.
+          </div>
+        </article>
+      </div>
+
+      <!-- cháu 2 -->
+      <h3>2. Role Player Deals</h3>
+      <p>
+        Đây là các trade nhỏ hơn, chủ yếu trao đổi những cầu thủ bổ sung chiều sâu đội hình như 3&amp;D wing,
+        backup center hay combo guard.
+      </p>
+      <div class="chips">
+        <span class="chip">3&amp;D wing</span>
+        <span class="chip">Bench depth</span>
+        <span class="chip">Rotation piece</span>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="fake-img">Three-and-D wing trong màu áo Boston Celtics</div>
+          <div class="news-tag">Depth</div>
+          <div class="news-title">Boston Celtics bổ sung 3&amp;D wing từ đội đang tái thiết</div>
+          <div class="news-meta">Đổi pick vòng 2 · Tăng sức phòng ngự biên</div>
+          <div class="news-body">
+            Wing mới có khả năng phòng ngự nhiều vị trí và ném 3 ổn định,
+            giúp Celtics có thêm phương án đối phó các scorer cánh ở vòng playoff.
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="fake-img">Backup center tranh chấp bóng bật bảng</div>
+          <div class="news-tag">Bench big</div>
+<div class="news-title">Memphis Grizzlies trade lấy trung phong dự bị giàu thể lực</div>
+          <div class="news-meta">Cải thiện rebound và bảo vệ bảng rổ</div>
+          <div class="news-body">
+            Big man này đảm nhiệm vai trò chắn bóng và tranh chấp dưới rổ khi các trụ cột ra nghỉ,
+            giúp Grizzlies không bị hụt hơi ở khu vực painted area.
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="fake-img">Combo guard dẫn bóng cho second unit</div>
+          <div class="news-tag">Combo guard</div>
+          <div class="news-title">New York Knicks thêm combo guard giàu kinh nghiệm cho băng ghế dự bị</div>
+          <div class="news-meta">Thêm người điều phối second unit</div>
+          <div class="news-body">
+            Cầu thủ này có thể vừa ghi điểm vừa kiến tạo, giữ cho nhịp tấn công của Knicks ổn định ngay cả khi
+            Jalen Brunson không ở trên sân.
+          </div>
+        </article>
+      </div>
+
+      <!-- cháu 3 -->
+      <h3>3. Draft Day Trades</h3>
+      <p><hr />
+
+    <!-- TRANG CON 2: FREE AGENCY -->
+    <section id="freeagency">
+      <div class="page-badge">Trang con 2</div>
+      <h2>Free Agency</h2>
+      <p class="section-note">Gồm 3 mục nhỏ: Max Contract Stars, Key Starters, Bargain Signings.</p>
+
+      <!-- cháu 1 -->
+      <h3>1. Max Contract Stars</h3>
+      <p>
+        Đây là những ngôi sao hàng đầu thị trường, thường ký hợp đồng max hoặc supermax
+        và trở thành trung tâm trong kế hoạch dài hạn của đội bóng.
+      </p>
+      <div class="chips">
+        <span class="chip">Supermax</span>
+        <span class="chip">Franchise player</span>
+        <span class="chip">Face of the team</span>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="fake-img">Jayson Tatum ăn mừng trong màu áo Boston Celtics</div>
+          <div class="news-tag">Supermax</div>
+          <div class="news-title">Boston Celtics giữ chân Jayson Tatum với hợp đồng supermax</div>
+          <div class="news-meta">Hợp đồng 5 năm · Lương kỷ lục của đội</div>
+          <div class="news-body">
+            Việc gia hạn giúp Celtics yên tâm xây dựng đội hình xoay quanh Tatum,
+            tiếp tục mục tiêu cạnh tranh chức vô địch nhiều mùa liên tiếp.
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="fake-img">Luka Dončić điều phối tấn công cho Dallas Mavericks</div>
+          <div class="news-tag">Max</div>
+          <div class="news-title">Dallas Mavericks ký max contract dài hạn với Luka Dončić</div>
+          <div class="news-meta">Xây dựng lối chơi xoay quanh siêu sao người Slovenia</div>
+          <div class="news-body">
+            Mavericks cam kết đầu tư đội hình và hệ thống phù hợp nhất để phát huy khả năng kiến tạo
+            và ghi điểm của Dončić trong nhiều năm tới.
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="fake-img">Forward All-NBA ra mắt đội bóng mới ở Eastern Conference</div>
+          <div class="news-tag">Conference shift</div>
+          <div class="news-title">Forward All-NBA ký max deal với một đội mạnh tại bờ Đông</div>
+          <div class="news-meta">Thay đổi cán cân quyền lực giữa hai miền</div>
+          <div class="news-body">
+            Đội bóng mới lập tức bước vào nhóm tranh vé playoff, còn conference cũ phải điều chỉnh
+            lại chiến thuật trước sự ra đi của một ngôi sao lớn.
+          </div>
+        </article>
+      </div>
+
+      <!-- cháu 2 -->
+      <h3>2. Key Starters</h3>
+      <p>
+        Nhóm cầu thủ ở đẳng cấp “starter” tuy không phải siêu sao nhưng giữ vai trò then chốt
+trong đội hình chính: two-way wing, pick-and-roll big, floor general…
+      </p>
+      <div class="chips">
+        <span class="chip">Two-way wing</span>
+        <span class="chip">Starting five</span>
+        <span class="chip">Fit &amp; chemistry</span>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="fake-img">Wing phòng ngự cho Miami Heat</div>
+          <div class="news-tag">Wing</div>
+          <div class="news-title">Miami Heat ký hợp đồng 3 năm với một two-way wing đa năng</div>
+          <div class="news-meta">Phù hợp triết lý “Heat Culture”</div>
+          <div class="news-body">
+            Cầu thủ mới có thể kèm các guard lớn và forward nhanh, đồng thời ném 3 ở mức ổn,
+            giúp Heat duy trì lối chơi giàu năng lượng và kỷ luật.
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="fake-img">Point guard điều phối bóng cho Minnesota Timberwolves</div>
+          <div class="news-tag">PG</div>
+          <div class="news-title">Minnesota Timberwolves bổ sung point guard dày dặn kinh nghiệm</div>
+          <div class="news-meta">Hợp đồng 2+1 · Team option năm cuối</div>
+          <div class="news-body">
+            Sự xuất hiện của PG mới giúp Timberwolves kiểm soát nhịp độ trận đấu tốt hơn
+            và giảm bớt gánh nặng cầm bóng cho Anthony Edwards.
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="fake-img">Big man chạy pick-and-roll với Trae Young</div>
+          <div class="news-tag">Big</div>
+          <div class="news-title">Atlanta Hawks ký big man chuyên chạy pick-and-roll</div>
+          <div class="news-meta">Tối đa hóa sức mạnh của Trae Young</div>
+          <div class="news-body">
+            Big man này có khả năng bắt bóng trên không và dứt điểm mạnh mẽ quanh rổ,
+            khiến các tình huống 2-man game của Hawks trở nên khó đoán hơn.
+          </div>
+        </article>
+      </div>
+
+      <!-- cháu 3 -->
+      <h3>3. Bargain Signings</h3>
+      <p>
+        Những bản hợp đồng giá rẻ nhưng rất hiệu quả, thường là vet minimum hoặc mid-level,
+        được xem là “steal” của kỳ free agency.
+      </p>
+      <div class="chips">
+        <span class="chip">Vet minimum</span>
+        <span class="chip">Mid-level</span>
+        <span class="chip">High value</span>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="fake-img">Guard kỳ cựu chỉ đạo đồng đội trẻ</div>
+          <div class="news-tag">Vet min</div>
+          <div class="news-title">Los Angeles Lakers ký vet guard theo hợp đồng tối thiểu</div>
+<div class="news-meta">Tập trung vào leadership hơn là thống kê</div>
+          <div class="news-body">
+            Dù không còn ghi nhiều điểm, guard này mang đến kinh nghiệm playoff dày dặn
+            và có tiếng nói quan trọng trong phòng thay đồ của Lakers.
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="fake-img">Stretch big ném 3 từ góc sân</div>
+          <div class="news-tag">Stretch big</div>
+          <div class="news-title">Golden State Warriors dùng mid-level exception cho một stretch big</div>
+          <div class="news-meta">Hỗ trợ phong cách small-ball</div>
+          <div class="news-body">
+            Khả năng ném 3 của stretch big giúp mở rộng không gian tấn công,
+            tạo thêm cơ hội di chuyển không bóng cho Stephen Curry và Klay Thompson.
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="fake-img">Guard 3&amp;D phòng ngự perimeter cho Toronto Raptors</div>
+          <div class="news-tag">Steal</div>
+          <div class="news-title">Toronto Raptors ký guard 3&amp;D với mức lương thấp hơn giá trị</div>
+          <div class="news-meta">Được đánh giá là bản hợp đồng hời</div>
+          <div class="news-body">
+            Cầu thủ này phòng ngự tốt ở vòng ngoài và ném 3 ổn định,
+            rất phù hợp với lối chơi đề cao chiều dài sải tay và áp lực phòng ngự của Raptors.
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <hr />
+
+    <!-- TRANG CON 3: TEAM MOVES -->
+    <section id="teammoves">
+      <div class="page-badge">Trang con 3</div>
+      <h2>Team Moves</h2>
+      <p class="section-note">Gồm 3 mục nhỏ: Title Contenders, Rebuilding Teams, Surprise Stories.</p>
+
+      <!-- cháu 1 -->
+      <h3>1. Title Contenders</h3>
+      <p>
+        Các đội đặt mục tiêu vô địch thường thực hiện những điều chỉnh tinh tế: thêm veteran,
+        gia cố chiều sâu băng ghế, chấp nhận luxury tax để giữ bộ khung mạnh nhất.
+      </p>
+      <div class="chips">
+        <span class="chip">Championship window</span>
+        <span class="chip">Luxury tax</span>
+        <span class="chip">Veteran presence</span>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="fake-img">Boston Celtics tập luyện với đội hình hoàn chỉnh</div>
+          <div class="news-tag">Rotation tweak</div>
+          <div class="news-title">Boston Celtics thêm wing phòng ngự và shooter dự bị</div>
+          <div class="news-meta">Hoàn thiện băng ghế cho playoff</div>
+          <div class="news-body">
+            Sự bổ sung này giúp Celtics có thêm người kèm các ngôi sao cánh
+và giữ được chất lượng ném 3 khi rotation thu hẹp ở giai đoạn quan trọng.
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="fake-img">Denver Nuggets trò chuyện với veteran từng vô địch</div>
+          <div class="news-tag">Vet leader</div>
+          <div class="news-title">Denver Nuggets ký veteran từng vô địch NBA</div>
+          <div class="news-meta">Thêm kinh nghiệm và sự bình tĩnh</div>
+          <div class="news-body">
+            Veteran này mang đến kinh nghiệm xử lý những tình huống căng thẳng,
+            hỗ trợ Nikola Jokić và Jamal Murray trên cương vị thủ lĩnh tinh thần.
+          </div>
+        </article>
+
+        <article class="news-card">
+          <div class="fake-img">Biểu đồ quỹ lương của một contender vượt luxury tax</div>
+          <div class="news-tag">All-in</div>
+          <div class="news-title">Một contender chấp nhận vượt sâu luxury tax để giữ bộ khung vô địch</div>
+          <div class="news-meta">Đổi linh hoạt tài chính lấy cơ hội lên ngôi</div>
+          <div class="news-body">
+            Ban lãnh đạo cho thấy họ ưu tiên chức vô địch hiện tại hơn không gian lương trong tương lai,
+            sẵn sàng đóng thuế xa xỉ để giữ trọn bộ khung trụ cột.
+          </div>
+        </article>
+      </div>
+
+      <!-- cháu 2 -->
+      <h3>2. Rebuilding Teams</h3>
+      <p>
+        Nhóm đội này tập trung tái thiết: tích lũy pick, cho cầu thủ trẻ ra sân nhiều,
+        lựa chọn HLV phù hợp với định hướng phát triển dài hạn.
+      </p>
+      <div class="chips">
+        <span class="chip">Rebuild</span>
+        <span class="chip">Young core</span>
+        <span class="chip">Future assets</span>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="fake-img">Dàn cầu thủ trẻ của Detroit Pistons</div>
+          <div class="news-tag">Young core</div>
+          <div class="news-title">Detroit Pistons dồn phút thi đấu cho Cade Cunningham và đồng đội</div>
+          <div class="news-meta">Ưu ti
+        Nhiều trade thú vị diễn ra ngay trong đêm NBA Draft: các đội đổi pick để nhảy lên hoặc lùi xuống,
+        gom thêm tài sản cho tương lai.
+      </p>
+      <div class="chips">
+        <span class="chip">Move up</span>
+        <span class="chip">Move down</span>
+        <span class="chip">Draft capital</span>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="fake-img">Houston Rockets trong phòng họp draft</div>
+          <div class="news-tag">Move up</div>
+          <d
